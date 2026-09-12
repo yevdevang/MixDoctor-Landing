@@ -183,6 +183,14 @@ body {
     background-clip: text;
 }
 
+.brand-mix {
+    color: var(--primary-purple);
+}
+
+.brand-doctor {
+    color: var(--secondary-pink);
+}
+
 .hero-subtitle {
     font-size: 20px;
     color: var(--text-secondary);
