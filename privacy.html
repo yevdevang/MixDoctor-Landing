@@ -75,7 +75,7 @@
         <main>
             <section class="hero">
                 <h1>Privacy Policy</h1>
-                <p class="subtitle">Last Updated: December 26, 2025</p>
+                <p class="subtitle">Last Updated: September 12, 2026</p>
             </section>
 
             <section id="overview" class="content-section">
@@ -130,8 +130,10 @@
                         not audio content)
                     </p>
                     <p>
-                        <strong>Where it's sent:</strong> Anonymized metadata is sent to Claude AI (Anthropic) for 
-                        generating mixing recommendations
+                        <strong>Where it's sent:</strong> On devices running iOS 26 or later, mixing recommendations
+                        are generated fully on-device using Apple Intelligence — no data leaves your device. On earlier
+                        iOS versions, anonymized metadata is sent to Claude AI (Anthropic) for generating mixing
+                        recommendations
                     </p>
                     <p>
                         <strong>What's NOT sent:</strong> Your actual audio files are never uploaded or transmitted
@@ -172,7 +174,8 @@
                         <span class="icon">🎯</span>
                         <div>
                             <strong>AI Recommendations</strong>
-                            <p>Send anonymized technical metadata to AI service for mixing suggestions</p>
+                            <p>Generate mixing suggestions fully on-device using Apple Intelligence on iOS 26 or later,
+                               or by sending anonymized technical metadata to Claude AI on earlier iOS versions</p>
                         </div>
                     </li>
                     <li>
@@ -213,8 +216,9 @@
                     <div class="security-card">
                         <div class="security-icon">🎯</div>
                         <h3>Metadata Only</h3>
-                        <p>AI analysis uses only technical measurements (LUFS, frequency data, etc.), 
-                           never your actual audio content.</p>
+                        <p>On iOS 26 and later, AI recommendations are generated entirely on-device with Apple
+                           Intelligence. On earlier iOS versions, AI analysis uses only technical measurements
+                           (LUFS, frequency data, etc.), never your actual audio content.</p>
                     </div>
 
                     <div class="security-card">
@@ -243,12 +247,22 @@
             <section id="third-party" class="content-section">
                 <h2>Third-Party Services</h2>
                 <p>MixDoctor uses the following third-party services:</p>
-                
+
+                <div class="info-card">
+                    <h3>Apple Intelligence (On-Device)</h3>
+                    <p>
+                        On devices running iOS 26 or later, MixDoctor uses Apple's on-device Apple Intelligence
+                        models to generate mixing recommendations. This processing happens entirely on your device —
+                        no data is sent to Apple or any other party.
+                    </p>
+                </div>
+
                 <div class="info-card">
                     <h3>Claude AI by Anthropic</h3>
                     <p>
-                        We use Claude Sonnet 4.5 to generate intelligent mixing recommendations. Only anonymized 
-                        technical metadata (not audio files) is sent to Anthropic's API. For more information, 
+                        On devices running iOS versions earlier than 26, we use Claude Sonnet 4.5 to generate
+                        intelligent mixing recommendations. Only anonymized technical metadata (not audio files)
+                        is sent to Anthropic's API. For more information,
                         see <a href="https://www.anthropic.com/privacy" target="_blank" rel="noopener">Anthropic's Privacy Policy</a>.
                     </p>
                 </div>
