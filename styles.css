@@ -1,8 +1,8 @@
 /* Root Variables */
 :root {
-    --primary-purple: #6B46C1;
-    --primary-purple-dark: #5B3BA8;
-    --secondary-pink: #EC4899;
+    --primary-purple: #6F2CDE;
+    --primary-purple-dark: #5A1FBF;
+    --secondary-pink: #CB2F96;
     --secondary-orange: #F97316;
     --background: #FFFFFF;
     --surface: #F9FAFB;
@@ -10,9 +10,10 @@
     --text-secondary: #6B7280;
     --border: #E5E7EB;
     --shadow: rgba(0, 0, 0, 0.1);
-    --gradient-1: linear-gradient(135deg, #6B46C1 0%, #9333EA 100%);
+    --gradient-1: linear-gradient(135deg, #6F2CDE 0%, #CB2F96 100%);
+    --gradient-text: linear-gradient(135deg, #6F2CDE 0%, #CB2F96 100%);
     --gradient-2: linear-gradient(135deg, #EC4899 0%, #F97316 100%);
-    --gradient-bg: linear-gradient(135deg, #6366F1 0%, #8B5CF6 25%, #D946EF 50%, #EC4899 75%, #F97316 100%);
+    --gradient-bg: linear-gradient(135deg, #4C1D95 0%, #6F2CDE 45%, #CB2F96 100%);
 }
 
 [data-theme="dark"] {
@@ -22,6 +23,9 @@
     --text-secondary: #94A3B8;
     --border: #334155;
     --shadow: rgba(0, 0, 0, 0.3);
+    --primary-purple: #A78CFA;
+    --primary-purple-dark: #C4B1FC;
+    --gradient-text: linear-gradient(135deg, #A78CFA 0%, #F078C0 100%);
 }
 
 /* Reset & Base Styles */
@@ -177,7 +181,7 @@ body {
 }
 
 .gradient-text {
-    background: var(--gradient-1);
+    background: var(--gradient-text);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -223,12 +227,12 @@ body {
 .btn-primary {
     background: var(--gradient-1);
     color: white;
-    box-shadow: 0 4px 14px rgba(107, 70, 193, 0.4);
+    box-shadow: 0 4px 14px rgba(111, 44, 222, 0.4);
 }
 
 .btn-primary:hover {
     transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(107, 70, 193, 0.5);
+    box-shadow: 0 6px 20px rgba(111, 44, 222, 0.5);
 }
 
 .btn-secondary {
@@ -249,7 +253,8 @@ body {
 }
 
 .btn-outline:hover {
-    background: var(--primary-purple);
+    background: var(--gradient-1);
+    border-color: transparent;
     color: white;
 }
 
@@ -322,7 +327,7 @@ body {
     justify-content: center;
     background: var(--gradient-1);
     border-radius: 20px;
-    box-shadow: 0 8px 24px rgba(107, 70, 193, 0.3);
+    box-shadow: 0 8px 24px rgba(111, 44, 222, 0.3);
 }
 
 .platform-icon svg {
@@ -618,7 +623,7 @@ section {
     justify-content: center;
     font-size: 32px;
     font-weight: 800;
-    box-shadow: 0 8px 20px rgba(107, 70, 193, 0.3);
+    box-shadow: 0 8px 20px rgba(111, 44, 222, 0.3);
 }
 
 .step h3 {
@@ -752,7 +757,7 @@ section {
 
 .pricing-card.featured {
     border-color: var(--primary-purple);
-    background: linear-gradient(135deg, rgba(107, 70, 193, 0.1) 0%, rgba(147, 51, 234, 0.1) 100%);
+    background: linear-gradient(135deg, rgba(111, 44, 222, 0.1) 0%, rgba(203, 47, 150, 0.1) 100%);
     transform: scale(1.05);
 }
 
@@ -838,7 +843,7 @@ section {
 
 .cta .btn-primary {
     background: white;
-    color: var(--primary-purple);
+    color: #5A1FBF;
 }
 
 .cta .btn-primary:hover {
@@ -1126,12 +1131,12 @@ section {
 .cookie-btn-accept {
     background: var(--gradient-1);
     color: white;
-    box-shadow: 0 2px 8px rgba(107, 70, 193, 0.3);
+    box-shadow: 0 2px 8px rgba(111, 44, 222, 0.3);
 }
 
 .cookie-btn-accept:hover {
     transform: translateY(-2px);
-    box-shadow: 0 4px 12px rgba(107, 70, 193, 0.4);
+    box-shadow: 0 4px 12px rgba(111, 44, 222, 0.4);
 }
 
 .cookie-btn-decline {

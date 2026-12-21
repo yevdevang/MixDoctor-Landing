@@ -201,8 +201,8 @@ document.querySelectorAll('.btn').forEach(button => {
 });
 
 // Console message for developers
-console.log('%c🎵 MixDoctor', 'font-size: 24px; font-weight: bold; color: #6B46C1;');
-console.log('%cAI Audio Analyzer', 'font-size: 14px; color: #EC4899;');
+console.log('%c🎵 MixDoctor', 'font-size: 24px; font-weight: bold; color: #6F2CDE;');
+console.log('%cAI Audio Analyzer', 'font-size: 14px; color: #CB2F96;');
 console.log('%cInterested in our API? Contact us at sound1980@gmail.com', 'font-size: 12px; color: #666;');
 
 // Preload critical images (if any)

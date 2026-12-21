@@ -27,7 +27,7 @@
     <link rel="canonical" href="https://mixdoctor.app/">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="author" content="MixDoctor">
-    <meta name="theme-color" content="#6366f1">
+    <meta name="theme-color" content="#6F2CDE">
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
 
     
@@ -80,10 +80,10 @@
       "name": "MixDoctor",
       "applicationCategory": "MultimediaApplication",
       "operatingSystem": ["iOS", "iPadOS", "macOS"],
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "ratingCount": "150"
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
       },
       "description": "AI mix and mixing analyzer app with AI-powered insights for music producers. Analyze stereo width, phase coherence, mono compatibility, and more.",
       "screenshot": "https://mixdoctor.app/assets/img/iPhone/Import_iPhone.png",
@@ -94,9 +94,13 @@
         "Mono Compatibility Check",
         "Dynamic Range Analysis",
         "Frequency Balance Visualization",
-        "LUFS Metering"
+        "LUFS Metering",
+        "Genre-Aware Scoring",
+        "Shareable Score Card and PDF Report",
+        "Mix Version History",
+        "On-Device AI Analysis with Lifetime Pro"
       ],
-      "softwareVersion": "1.0",
+      "softwareVersion": "2.0.4",
       "datePublished": "2025-01-09",
       "author": {
         "@type": "Organization",
@@ -153,11 +157,12 @@
                     <span class="gradient-text">Right On Your Device</span>
                 </h1>
                 <p class="hero-subtitle">
-                    Analyze your mix with AI-powered insights. Get instant feedback on stereo width,
-                    phase coherence, mono compatibility, and more. Elevate your music production.
+                    Analyze your mix with AI-powered insights. Get a 0–100 score and instant feedback on
+                    stereo width, phase coherence, mono compatibility, and more, then share the results
+                    as a score card or PDF report.
                 </p>
                 <div class="hero-buttons">
-                    <a href="https://apps.apple.com/us/app/mixdoctor-audio-mix-analyzer/id6755783912" 
+                    <a href="https://apps.apple.com/us/app/mixdoctor-ai-audio-analyzer/id6755783912" 
                        class="btn btn-primary"
                        onclick="gtag('event', 'click', {'event_category': 'app_store', 'event_label': 'hero_button'});">
                         <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
@@ -225,7 +230,7 @@
                 <div class="feature-card">
                     <div class="feature-icon">🎵</div>
                     <h3>Import Your Audio Files</h3>
-                    <p>Select your music genre and production stage (Mix or Master), then upload WAV or MP3 files. Easy workflow with drag and drop support on macOS.</p>
+                    <p>Pick your genre and production stage (Mix or Master), then import WAV, MP3 or AIFF files. Easy workflow with drag and drop support on macOS.</p>
                 </div>
                 
                 <div class="feature-card">
@@ -243,13 +248,31 @@
                 <div class="feature-card">
                     <div class="feature-icon">🤖</div>
                     <h3>AI-Powered Insights</h3>
-                    <p>Receive intelligent mixing recommendations — generated fully on-device with Apple Intelligence on iOS 26, or powered by Claude AI on earlier versions. Get actionable feedback to improve your mixes.</p>
+                    <p>Get a 0–100 score and actionable recommendations from Anthropic's Claude 5.5 models, which read a spectrogram of your track the way a mixing engineer reads an analyzer. With Lifetime Pro, the AI runs fully on your device instead.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🎚️</div>
+                    <h3>Genre-Aware Scoring</h3>
+                    <p>Choose from 9 genres, including Pop, Hip-Hop, EDM, Rock, Metal, Jazz and Classical. Scores and recommendations follow genre-specific standards, so a loud Metal master isn't judged like an acoustic jazz record.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">📤</div>
+                    <h3>Share Your Results</h3>
+                    <p>Share a clean score card image or a full PDF report straight from the Results screen. Free for everyone.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🕘</div>
+                    <h3>Mix Version History</h3>
+                    <p>Re-analyze or upload a new bounce and MixDoctor saves every version, with a score timeline so you can watch your mix improve. It even warns you before you replace a mix with the wrong file.</p>
                 </div>
                 
                 <div class="feature-card">
                     <div class="feature-icon">🔒</div>
                     <h3>Privacy First</h3>
-                    <p>All analysis happens locally on your device. Your audio files never leave your device. Optional iCloud sync available.</p>
+                    <p>Your audio files never leave your device. Claude only receives technical measurements and a spectrogram image. With Lifetime Pro, the AI runs fully on your device instead (Apple Intelligence, or a built-in model on devices without it). Optional iCloud sync.</p>
                 </div>
                 
                 <div class="feature-card">
@@ -334,11 +357,11 @@
                 <div class="feature-content">
                     <div class="feature-number">01</div>
                     <h3>Import Your Audio Files</h3>
-                    <p>Start by selecting your music genre and production stage (Mix or Master) from easy-to-use pickers. Once configured, import your WAV or MP3 files from your device or iCloud Drive. Drag and drop is available on macOS for streamlined desktop workflow.</p>
+                    <p>Start by selecting your music genre and production stage (Mix or Master) from easy-to-use pickers. Once configured, import your WAV, MP3 or AIFF files from your device or iCloud Drive. Drag and drop is available on macOS for streamlined desktop workflow.</p>
                     <ul class="feature-list">
-                        <li>✓ Genre selection for tailored analysis</li>
+                        <li>✓ 9 genres for tailored scoring</li>
                         <li>✓ Mix or Master stage options</li>
-                        <li>✓ WAV & MP3 format support</li>
+                        <li>✓ WAV, MP3 & AIFF support</li>
                         <li>✓ Drag and drop (macOS)</li>
                     </ul>
                 </div>
@@ -385,7 +408,7 @@
                         <li>✓ Comprehensive metrics</li>
                         <li>✓ Visual representations</li>
                         <li>✓ AI recommendations</li>
-                        <li>✓ Export reports</li>
+                        <li>✓ Share a score card or PDF report</li>
                     </ul>
                 </div>
                 <div class="feature-image">
@@ -423,7 +446,7 @@
                 <div class="step">
                     <div class="step-number">3</div>
                     <h3>Get Insights</h3>
-                    <p>Review detailed analysis results, AI recommendations, and actionable steps to improve your mix quality.</p>
+                    <p>Review detailed analysis results, AI recommendations, and actionable steps to improve your mix quality, then share a score card or PDF report.</p>
                 </div>
             </div>
         </div>
@@ -484,17 +507,17 @@
             <div class="faq-list">
                 <details class="faq-item">
                     <summary>What is MixDoctor?</summary>
-                    <p>MixDoctor is an AI audio analyzer for iPhone, iPad, and Mac. It gives music producers instant feedback on stereo width, phase coherence, mono compatibility, dynamic range, frequency balance, and LUFS loudness, along with AI-powered mixing recommendations.</p>
+                    <p>MixDoctor is an AI audio analyzer for iPhone, iPad, and Mac. It gives music producers a 0–100 mix score and instant feedback on stereo width, phase coherence, mono compatibility, dynamic range, frequency balance, and LUFS loudness, along with AI-powered mixing recommendations.</p>
                 </details>
 
                 <details class="faq-item">
                     <summary>What audio file formats does MixDoctor support?</summary>
-                    <p>MixDoctor supports WAV and MP3 files. You can import them from your device or iCloud Drive, or drag and drop directly into the app on macOS.</p>
+                    <p>MixDoctor supports WAV, MP3, and AIFF files. You can import them from your device or iCloud Drive, or drag and drop directly into the app on macOS.</p>
                 </details>
 
                 <details class="faq-item">
                     <summary>Is my audio uploaded to the cloud?</summary>
-                    <p>No. Core analysis runs locally on your device using Apple's Accelerate framework, so your audio files never leave your device. Optional iCloud sync is available if you want your results to follow you across devices.</p>
+                    <p>Your audio files are never uploaded. Core analysis runs locally on your device. To generate AI feedback, MixDoctor sends only technical measurements and a spectrogram image (a picture of your track's frequency content, not playable audio) to Anthropic's Claude. With Lifetime Pro on a supported device, the AI analysis runs entirely on-device instead, so nothing is sent at all. Optional iCloud sync is available if you want your results to follow you across devices.</p>
                 </details>
 
                 <details class="faq-item">
@@ -518,8 +541,23 @@
                 </details>
 
                 <details class="faq-item">
+                    <summary>Can I share my analysis results?</summary>
+                    <p>Yes. From the Results screen you can share a clean score card image or a full PDF report. The score card shows your overall score plus loudness, dynamic range, peak level, stereo width, phase coherence, and mono compatibility. Sharing is free for everyone.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>What is Lifetime Pro?</summary>
+                    <p>Lifetime Pro is a one-time purchase that unlocks unlimited on-device mix analysis. There is no subscription and no monthly limit, and your analysis never leaves your device. It uses Apple Intelligence where available, or a built-in on-device model (downloaded once on first use) on devices without it. MixDoctor checks that your device is supported before you buy.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Does MixDoctor keep a history of my mix versions?</summary>
+                    <p>Yes. Each time you re-analyze a track or upload a new bounce, MixDoctor saves a snapshot of that version. Once you have two or more versions, a score timeline shows your progress, and you can open any version to review its full analysis.</p>
+                </details>
+
+                <details class="faq-item">
                     <summary>Is MixDoctor free to download?</summary>
-                    <p>Yes, MixDoctor is free to download on the App Store.</p>
+                    <p>Yes. MixDoctor is free to download and includes 4 free analyses plus 4 demo tracks to try right away. For more, Pro plans offer 10 analyses per week (weekly) or 50 per month (monthly or yearly), and the one-time Lifetime Pro purchase unlocks unlimited on-device analysis. Sharing score cards and PDF reports is free for everyone.</p>
                 </details>
             </div>
         </div>
@@ -536,7 +574,7 @@
           "name": "What is MixDoctor?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "MixDoctor is an AI audio analyzer for iPhone, iPad, and Mac. It gives music producers instant feedback on stereo width, phase coherence, mono compatibility, dynamic range, frequency balance, and LUFS loudness, along with AI-powered mixing recommendations."
+            "text": "MixDoctor is an AI audio analyzer for iPhone, iPad, and Mac. It gives music producers a 0–100 mix score and instant feedback on stereo width, phase coherence, mono compatibility, dynamic range, frequency balance, and LUFS loudness, along with AI-powered mixing recommendations."
           }
         },
         {
@@ -544,7 +582,7 @@
           "name": "What audio file formats does MixDoctor support?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "MixDoctor supports WAV and MP3 files. You can import them from your device or iCloud Drive, or drag and drop directly into the app on macOS."
+            "text": "MixDoctor supports WAV, MP3, and AIFF files. You can import them from your device or iCloud Drive, or drag and drop directly into the app on macOS."
           }
         },
         {
@@ -552,7 +590,7 @@
           "name": "Is my audio uploaded to the cloud?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Core analysis runs locally on your device using Apple's Accelerate framework, so your audio files never leave your device. Optional iCloud sync is available if you want your results to follow you across devices."
+            "text": "Your audio files are never uploaded. Core analysis runs locally on your device. To generate AI feedback, MixDoctor sends only technical measurements and a spectrogram image (a picture of your track's frequency content, not playable audio) to Anthropic's Claude. With Lifetime Pro on a supported device, the AI analysis runs entirely on-device instead, so nothing is sent at all. Optional iCloud sync is available if you want your results to follow you across devices."
           }
         },
         {
@@ -589,10 +627,34 @@
         },
         {
           "@type": "Question",
+          "name": "Can I share my analysis results?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. From the Results screen you can share a clean score card image or a full PDF report. The score card shows your overall score plus loudness, dynamic range, peak level, stereo width, phase coherence, and mono compatibility. Sharing is free for everyone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is Lifetime Pro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lifetime Pro is a one-time purchase that unlocks unlimited on-device mix analysis. There is no subscription and no monthly limit, and your analysis never leaves your device. It uses Apple Intelligence where available, or a built-in on-device model (downloaded once on first use) on devices without it. MixDoctor checks that your device is supported before you buy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does MixDoctor keep a history of my mix versions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Each time you re-analyze a track or upload a new bounce, MixDoctor saves a snapshot of that version. Once you have two or more versions, a score timeline shows your progress, and you can open any version to review its full analysis."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Is MixDoctor free to download?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, MixDoctor is free to download on the App Store."
+            "text": "Yes. MixDoctor is free to download and includes 4 free analyses plus 4 demo tracks to try right away. For more, Pro plans offer 10 analyses per week (weekly) or 50 per month (monthly or yearly), and the one-time Lifetime Pro purchase unlocks unlimited on-device analysis. Sharing score cards and PDF reports is free for everyone."
           }
         }
       ]
@@ -605,7 +667,7 @@
             <div class="cta-content">
                 <h2>Ready to Improve Your Mixes?</h2>
                 <p>Start your journey with AI audio analysis. Take your music production to the next level.</p>
-                <a href="https://apps.apple.com/us/app/mixdoctor-audio-mix-analyzer/id6755783912" 
+                <a href="https://apps.apple.com/us/app/mixdoctor-ai-audio-analyzer/id6755783912" 
                    class="btn btn-primary btn-large"
                    onclick="gtag('event', 'click', {'event_category': 'app_store', 'event_label': 'cta_button'});">
                     <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
@@ -658,7 +720,7 @@
             </div>
             
             <div class="footer-bottom">
-                <p>&copy; 2025 MixDoctor. All rights reserved.</p>
+                <p>&copy; 2026 MixDoctor. All rights reserved.</p>
                 <p>AI Audio Analyzer • Privacy-First • Made with ❤️ for Audio Professionals</p>
             </div>
         </div>

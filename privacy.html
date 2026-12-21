@@ -75,7 +75,7 @@
         <main>
             <section class="hero">
                 <h1>Privacy Policy</h1>
-                <p class="subtitle">Last Updated: September 12, 2026</p>
+                <p class="subtitle">Last Updated: December 21, 2026</p>
             </section>
 
             <section id="overview" class="content-section">
@@ -124,16 +124,17 @@
                 </div>
 
                 <div class="info-card">
-                    <h3>🤖 AI Analysis Metadata</h3>
+                    <h3>🤖 AI Analysis Data</h3>
                     <p>
-                        <strong>What we collect:</strong> Only metadata from audio analysis (technical measurements, 
-                        not audio content)
+                        <strong>What we collect:</strong> Technical measurements from audio analysis, plus a 
+                        spectrogram image (a visual picture of your track's frequency content over time). 
+                        Neither contains your audio content.
                     </p>
                     <p>
-                        <strong>Where it's sent:</strong> On devices running iOS 26 or later, mixing recommendations
-                        are generated fully on-device using Apple Intelligence — no data leaves your device. On earlier
-                        iOS versions, anonymized metadata is sent to Claude AI (Anthropic) for generating mixing
-                        recommendations
+                        <strong>Where it's sent:</strong> Anonymized measurements and the spectrogram image are sent to
+                        Claude AI (Anthropic) for generating mixing recommendations. With Lifetime Pro on a supported
+                        device, AI analysis runs entirely on your device (using Apple Intelligence, or a built-in
+                        on-device model on devices without it) and nothing is sent to Anthropic.
                     </p>
                     <p>
                         <strong>What's NOT sent:</strong> Your actual audio files are never uploaded or transmitted
@@ -174,8 +175,8 @@
                         <span class="icon">🎯</span>
                         <div>
                             <strong>AI Recommendations</strong>
-                            <p>Generate mixing suggestions fully on-device using Apple Intelligence on iOS 26 or later,
-                               or by sending anonymized technical metadata to Claude AI on earlier iOS versions</p>
+                            <p>Generate mixing suggestions fully on-device with Lifetime Pro, or send anonymized
+                               technical measurements and a spectrogram image to Claude AI (Anthropic) otherwise</p>
                         </div>
                     </li>
                     <li>
@@ -215,10 +216,10 @@
 
                     <div class="security-card">
                         <div class="security-icon">🎯</div>
-                        <h3>Metadata Only</h3>
-                        <p>On iOS 26 and later, AI recommendations are generated entirely on-device with Apple
-                           Intelligence. On earlier iOS versions, AI analysis uses only technical measurements
-                           (LUFS, frequency data, etc.), never your actual audio content.</p>
+                        <h3>No Audio Uploaded</h3>
+                        <p>AI analysis uses only technical measurements (LUFS, frequency data, etc.) and a
+                           spectrogram image, never your actual audio content. With Lifetime Pro, the AI
+                           analysis runs on your device and none of it is sent anywhere.</p>
                     </div>
 
                     <div class="security-card">
@@ -249,20 +250,23 @@
                 <p>MixDoctor uses the following third-party services:</p>
 
                 <div class="info-card">
-                    <h3>Apple Intelligence (On-Device)</h3>
+                    <h3>On-Device AI (Lifetime Pro)</h3>
                     <p>
-                        On devices running iOS 26 or later, MixDoctor uses Apple's on-device Apple Intelligence
-                        models to generate mixing recommendations. This processing happens entirely on your device —
-                        no data is sent to Apple or any other party.
+                        With Lifetime Pro on a supported device, MixDoctor generates mixing recommendations entirely
+                        on your device, using Apple's on-device Apple Intelligence models where available, or a
+                        built-in on-device model on devices without it. The built-in model is downloaded once on
+                        first use and then runs locally. Your audio analysis is not sent to Apple, Anthropic, or any
+                        other party.
                     </p>
                 </div>
 
                 <div class="info-card">
                     <h3>Claude AI by Anthropic</h3>
                     <p>
-                        On devices running iOS versions earlier than 26, we use Claude Sonnet 4.5 to generate
-                        intelligent mixing recommendations. Only anonymized technical metadata (not audio files)
-                        is sent to Anthropic's API. For more information,
+                        We use Anthropic's Claude 5.5 models to generate intelligent mixing recommendations for
+                        everyone except Lifetime Pro users on supported devices, whose analysis runs on-device.
+                        Only anonymized technical measurements and a spectrogram image (not audio files) are sent
+                        to Anthropic's API. For more information,
                         see <a href="https://www.anthropic.com/privacy" target="_blank" rel="noopener">Anthropic's Privacy Policy</a>.
                     </p>
                 </div>

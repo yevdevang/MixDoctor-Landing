@@ -2,10 +2,10 @@
 
 :root {
     /* Purple theme from the app images */
-    --primary-color: #7C3AED;
-    --primary-dark: #6D28D9;
-    --primary-light: #A78BFA;
-    --accent-color: #EC4899;
+    --primary-color: #6F2CDE;
+    --primary-dark: #5A1FBF;
+    --primary-light: #A78CFA;
+    --accent-color: #CB2F96;
     
     /* Neutral colors */
     --background: #FFFFFF;
@@ -536,12 +536,12 @@ footer {
 .cookie-btn-accept {
     background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
     color: white;
-    box-shadow: 0 2px 8px rgba(107, 70, 193, 0.3);
+    box-shadow: 0 2px 8px rgba(111, 44, 222, 0.3);
 }
 
 .cookie-btn-accept:hover {
     transform: translateY(-2px);
-    box-shadow: 0 4px 12px rgba(107, 70, 193, 0.4);
+    box-shadow: 0 4px 12px rgba(111, 44, 222, 0.4);
 }
 
 .cookie-btn-decline {
